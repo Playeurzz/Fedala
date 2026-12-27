@@ -1,0 +1,5 @@
+version=1.0.0
+sha256=d1cd86226beb79ea4de852fc65abaf912224f234cb08ff4ba0b43555b18cd99b
+size=593026
+note=premiere version
+date=2026-12-27
