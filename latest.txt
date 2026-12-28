@@ -1,5 +1,5 @@
-version=1.0.4
-sha256=370629e0c9b3b47f6d233aa7ae8e33b05634a860a6ea9d7bb4a60abd60113b2f
-size=595043
-note=launcher: lancement apres maj, journal disque, verification de l extraction
+version=1.0.5
+sha256=ee526e2180c6976ec62ba85ed9e441ed8c6b6c22fa8143ce06161c5ddcfa47ee
+size=595358
+note=diagnostic INSERT/focus + trace du menu
 date=2026-12-28
