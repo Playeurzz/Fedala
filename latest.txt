@@ -1,5 +1,5 @@
-version=1.0.3
-sha256=3e20f5fd18298bd7ebd046be6277ab447b4f1ffcc24fe1eda629b123bc1f30c7
-size=594937
-note=ESP : plus de boites fantomes (joueurs sans pseudo / slots morts filtres)
+version=1.0.4
+sha256=370629e0c9b3b47f6d233aa7ae8e33b05634a860a6ea9d7bb4a60abd60113b2f
+size=595043
+note=launcher: lancement apres maj, journal disque, verification de l extraction
 date=2026-12-28
