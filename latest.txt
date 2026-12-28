@@ -1,5 +1,5 @@
-version=1.0.5
-sha256=ee526e2180c6976ec62ba85ed9e441ed8c6b6c22fa8143ce06161c5ddcfa47ee
-size=595358
-note=diagnostic INSERT/focus + trace du menu
+version=1.0.6
+sha256=df2cfcdbe1385c6049d45e5cd2da78af900ef5552748ac07fdf736e063277030
+size=595498
+note=ESP: joueurs sans pseudo de nouveau affiches, entites figees masquees
 date=2026-12-28
