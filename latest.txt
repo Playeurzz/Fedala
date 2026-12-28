@@ -1,5 +1,5 @@
-version=1.0.1
-sha256=b72b33797aec5613beaf9fe973f530175861b3d2a20c5b1fc81eeb21be7349bb
-size=593983
-note=aimbot plus stable : verrouillage de cible
+version=1.0.2
+sha256=64e78784dd6da020388d7c4d95da4e685eb83d8cbaa9eaa9a08c80889127e9f2
+size=594470
+note=menu: souris liberee + ESP: plus de boites fantomes
 date=2026-12-28
