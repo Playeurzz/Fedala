@@ -1,5 +1,5 @@
-version=1.0.8
-sha256=019289ef8bc9e5d12242a9127454233ece950e44f7cab895aa31e7a5856fec7c
-size=595752
-note=retrait du blocage DX11 introduit en 1.0.7 (Present n'etait plus hooke du tout)
+version=V1
+sha256=f5c6e3524a2be724f9cf0aa57bcab856a09310cb58d2df9ad0abd1f0d1ec9f88
+size=513617
+note=Version V1 (fedala.exe)
 date=2026-12-28
