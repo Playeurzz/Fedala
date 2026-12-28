@@ -1,5 +1,5 @@
-version=1.0.2
-sha256=64e78784dd6da020388d7c4d95da4e685eb83d8cbaa9eaa9a08c80889127e9f2
-size=594470
-note=menu: souris liberee + ESP: plus de boites fantomes
+version=1.0.3
+sha256=3e20f5fd18298bd7ebd046be6277ab447b4f1ffcc24fe1eda629b123bc1f30c7
+size=594937
+note=ESP : plus de boites fantomes (joueurs sans pseudo / slots morts filtres)
 date=2026-12-28
