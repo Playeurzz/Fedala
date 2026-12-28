@@ -1,5 +1,5 @@
-version=1.0.7
-sha256=ab0b8d8765c12029d613a5b3673ea644c8005cdf3c154215d29d614c8308663a
-size=595802
-note=anti-crash: un seul hook par fonction, injection doublee ignoree, hook DX11 saute en DX9
+version=1.0.8
+sha256=019289ef8bc9e5d12242a9127454233ece950e44f7cab895aa31e7a5856fec7c
+size=595752
+note=retrait du blocage DX11 introduit en 1.0.7 (Present n'etait plus hooke du tout)
 date=2026-12-28
