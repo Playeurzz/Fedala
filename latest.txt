@@ -1,5 +1,4 @@
-version=V1
-sha256=f5c6e3524a2be724f9cf0aa57bcab856a09310cb58d2df9ad0abd1f0d1ec9f88
-size=513617
-note=Version V1 (fedala.exe)
+version=V15
+sha256=95506c5a52ff4161d1dff8488648aaf324fadbfb2e6103d14c872015b77f3196
+note=Fedala V15 (fedala.exe)
 date=2026-12-28
