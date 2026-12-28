@@ -1,5 +1,5 @@
-version=1.0.6
-sha256=df2cfcdbe1385c6049d45e5cd2da78af900ef5552748ac07fdf736e063277030
-size=595498
-note=ESP: joueurs sans pseudo de nouveau affiches, entites figees masquees
+version=1.0.7
+sha256=ab0b8d8765c12029d613a5b3673ea644c8005cdf3c154215d29d614c8308663a
+size=595802
+note=anti-crash: un seul hook par fonction, injection doublee ignoree, hook DX11 saute en DX9
 date=2026-12-28
